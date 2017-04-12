@@ -8,7 +8,7 @@ Welcome to the epicR wiki!
 3. Download and Install the latest version of Rtools from [https://cran.r-project.org/bin/windows/Rtools/](https://cran.r-project.org/bin/windows/Rtools/) 
 4. Using either an R session in Terminal or in R Studio, install the package `devtools`:
 
-  'install.packages ('devtools')'
+  `install.packages ('devtools')`
 
 5. Install epicR from GitHub:
 
@@ -21,7 +21,7 @@ Welcome to the epicR wiki!
 3. Install Xcode from Mac App Store. 
 4. Using either an R session in Terminal or in R Studio, install the package `devtools`:
 
-  'install.packages ('devtools')'
+  `install.packages ('devtools')`
 
 5. Install epicR from GitHub:
 
