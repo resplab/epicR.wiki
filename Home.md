@@ -16,6 +16,16 @@ Welcome to the epicR wiki!
 
 
 ## Mac OS Sierra and Later
+1. Download and Install the latest version of R from [https://cran.r-project.org/bin/macosx/](https://cran.r-project.org/bin/macosx/)
+2. Download and Install R Studio from [https://www.rstudio.com/products/rstudio/download/](https://www.rstudio.com/products/rstudio/download/)
+3. Install Xcode from Mac App Store. 
+4. Using either an R session in Terminal or in R Studio, install the package `devtools`:
+
+  'install.packages ('devtools')'
+
+5. Install epicR from GitHub:
+
+`devtools::install_github('aminadibi/epicR')`
 
 ## Ubuntu 16.04 and Later
 1. Install R by executing the following commands in Terminal:
