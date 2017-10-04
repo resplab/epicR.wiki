@@ -1,6 +1,9 @@
 ### Notes on PackYears:
+* In CanCOLD, average pack years for current smokers was 20.9 
+* In CanCOLD, average pack years for former smokers was 20.9 
+* In CanCOLD, average pack years for all (excluding non-smokers) was 24.00 
+* In CanCOLD, average pack years for all (including non-smokers) was 12.74 
 
-* Average pack years for former smokers in CanCOLD was 20.9 
 
 ### References:
 
