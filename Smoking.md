@@ -1,3 +1,7 @@
+### Notes on PackYears:
+
+* Average pack years for former smokers in CanCOLD was 20.9 
+
 ### References:
 
 * [WHO global report on trends in tobacco smoking 2000-2025](http://www.who.int/tobacco/publications/surveillance/reportontrendstobaccosmoking/en/index4.html) - Includes data specific to Canada
