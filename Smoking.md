@@ -4,6 +4,9 @@
 * In CanCOLD, average pack years for all (excluding non-smokers) was 24.00 
 * In CanCOLD, average pack years for all (including non-smokers) was 12.74 
 
+### Smoking Prevalence:
+* In CanCOLD, 13.54%  were smokers, 39.55% former-smokers, and 46.91%.
+
 
 ### References:
 
